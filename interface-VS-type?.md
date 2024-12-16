@@ -182,6 +182,6 @@ object가 따라야만 하는 규칙 또는 요구사항의 집합으로 취급�
 
 이외에도 여러 글들이 있다.
 
-[[[TypeScript] 타입스크립트 interface vs. type](https://cdragon.tistory.com/entry/TypeScript-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-interface-vs-type)](https://cdragon.tistory.com/entry/TypeScript-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-interface-vs-type)
+[[TypeScript] 타입스크립트 interface vs. type](https://cdragon.tistory.com/entry/TypeScript-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-interface-vs-type)](https://cdragon.tistory.com/entry/TypeScript-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-interface-vs-type)
 
 **어떤 것이 더 좋다 라는 여러가지 견해가 있는 것으로 보인다. 그렇기 때문에 어떤 것을 사용할 지 팀에서 정하여 컨벤션으로 정할 필요가 있어 보인다.**
