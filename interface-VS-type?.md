@@ -113,7 +113,9 @@ object가 따라야만 하는 규칙 또는 요구사항의 집합으로 취급�
     
     - type 은 선언 병합을 지원해주지 않는다. → 겹치는 경우 에러 발생.
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/f3712c5b-02e6-4029-9dad-f633d7b71a99/690f23b9-fa83-4bb4-bf86-aaa724952669/image.png)
+    
+  ![image](https://github.com/user-attachments/assets/0cb9f819-4182-40a9-a526-adfe9a73934a)
+
     
 
 1. extends 와 교차 타입
