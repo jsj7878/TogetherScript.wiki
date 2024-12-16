@@ -114,7 +114,7 @@ object가 따라야만 하는 규칙 또는 요구사항의 집합으로 취급�
     - type 은 선언 병합을 지원해주지 않는다. → 겹치는 경우 에러 발생.
     
     
-  ![image](https://github.com/user-attachments/assets/0cb9f819-4182-40a9-a526-adfe9a73934a)
+    ![image](https://github.com/user-attachments/assets/0cb9f819-4182-40a9-a526-adfe9a73934a)
 
     
 
